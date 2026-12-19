@@ -62,6 +62,6 @@ function applyZoom(){["worldMapLand","worldMapTerritories","worldMapSites"].forE
 $("worldMapZoomIn").onclick=()=>{zoom=Math.min(2.2,zoom+.2);applyZoom()};
 $("worldMapZoomOut").onclick=()=>{zoom=Math.max(1,zoom-.2);applyZoom()};
 $("worldMapReset").onclick=()=>{zoom=1;applyZoom()};
-const tab=document.querySelector('[data-page="worldmap"]');if(tab)tab.addEventListener("click",render);
+const nav=document.getElementById("historySectionSelect");if(nav)nav.addEventListener("change",()=>{if(nav.value==="worldmap")render()});
 render();
 })();
